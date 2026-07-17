@@ -1,0 +1,451 @@
+</body>
+</html>
+[7/13/2026 11:26 PM] 95153: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Car Management System</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:25px;
+    box-shadow:0 2px 8px rgba(0,0,0,.3);
+}
+
+nav{
+    margin-top:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+.hero{
+    width:90%;
+    max-width:1000px;
+    margin:30px auto;
+    background:white;
+    padding:30px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.hero img{
+    width:100%;
+    max-width:700px;
+    border-radius:10px;
+}
+
+.hero h2{
+    margin:20px 0 10px;
+    color:#333;
+}
+
+.hero p{
+    color:#666;
+}
+
+.features{
+    width:90%;
+    max-width:700px;
+    margin:30px auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.features ul{
+    display:inline-block;
+    text-align:left;
+    list-style-position:inside;
+    margin-top:15px;
+}
+
+.form-box{
+    width:90%;
+    max-width:500px;
+    margin:30px auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.form-box h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#007bff;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0056b3;
+}
+
+footer{
+    margin-top:40px;
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Car Management System</h1>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Add Car</a>
+<a href="#">View Cars</a>
+<a href="#">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=900" alt="Car">
+
+<h2>Welcome to Car Management System</h2>
+
+<p>Manage your car information easily with this simple and efficient system.</p>
+
+</section>
+
+<section class="features">
+
+<h2>System Features</h2>
+
+<ul>
+<li>Add New Car</li>
+<li>View All Cars</li>
+<li>Update Car Information</li>
+<li>Delete Car Information</li>
+<li>Search Car Details</li>
+</ul>
+
+</section>
+
+<div class="form-box">
+
+<h2>Add Car Form</h2>
+
+<form>
+
+<input type="text" placeholder="Car Name" required>
+
+<input type="text" placeholder="Brand Name" required>
+
+<input type="text" placeholder="Model" required>
+
+<input type="number" placeholder="Manufacturing Year" required>
+
+<input type="number" placeholder="Price" required>
+
+<button type="submit">Add Car</button>
+
+</form>
+
+</div>
+
+<footer>
+
+<p>&copy; 2026 Car Management System</p>
+
+<p>Developed by Kazi Mohiuddin</p>
+
+</footer>
+
+</body>
+</html>
+[7/13/2026 11:35 PM] 95153: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Car Management System</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f2f5f9;
+}
+
+header{
+background:linear-gradient(90deg,#000,#1f1f1f,#333);
+padding:20px 60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+color:orange;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+margin-left:25px;
+font-size:18px;
+font-weight:bold;
+transition:.4s;
+}
+
+nav a:hover{
+color:orange;
+}
+
+.hero{
+display:flex;
+justify-content:center;
+align-items:center;
+padding:70px 8%;
+background:white;
+flex-wrap:wrap;
+}
+
+.hero-text{
+flex:1;
+min-width:300px;
+}
+
+.hero-text h1{
+font-size:50px;
+color:#222;
+margin-bottom:20px;
+}
+
+.hero-text p{
+font-size:18px;
+color:#666;
+line-height:30px;
+margin-bottom:25px;
+}
+
+.hero-text button{
+padding:15px 35px;
+background:orange;
+color:white;
+border:none;
+border-radius:40px;
+font-size:18px;
+cursor:pointer;
+transition:.4s;
+}
+
+.hero-text button:hover{
+background:#ff6600;
+transform:scale(1.05);
+}
+
+.hero-image{
+flex:1;
+text-align:center;
+min-width:300px;
+}
+
+.hero-image img{
+width:100%;
+max-width:650px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+.section-title{
+text-align:center;
+font-size:36px;
+margin-top:50px;
+margin-bottom:40px;
+color:#222;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+Car Management
+</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Cars</a>
+<a href="#">Services</a>
+<a href="#">Register</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Car Management System</h1>
+
+<p>
+Manage all your vehicles easily.
+Add new cars, update information,
+search records and organize your
+car database with a professional
+management system.
+</p>
+
+<button>Explore Now</button>
+
+</div>
+
+<div class="hero-image">
+
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=900" alt="Car">
+
+</div>
+
+</section>
+[7/13/2026 11:37 PM] 95153: <!-- Features Section -->
+
+<h2 class="section-title">Our Features</h2>
+
+<section style="display:flex;justify-content:center;gap:25px;flex-wrap:wrap;padding:20px;">
+
+<div style="background:white;width:250px;padding:25px;border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,.2);text-align:center;">
+<h3>Add Car</h3>
+<p>Add new car information quickly and easily.</p>
+</div>
+
+<div style="background:white;width:250px;padding:25px;border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,.2);text-align:center;">
+<h3>Update Car</h3>
+<p>Edit and update car details anytime.</p>
+</div>
+
+<div style="background:white;width:250px;padding:25px;border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,.2);text-align:center;">
+<h3>Search Car</h3>
+<p>Find any vehicle instantly using search.</p>
+</div>
+
+<div style="background:white;width:250px;padding:25px;border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,.2);text-align:center;">
+<h3>Delete Car</h3>
+<p>Remove unwanted vehicle records safely.</p>
+</div>
+
+</section>
+
+<!-- Registration Form -->
+
+<h2 class="section-title">Car Registration Form</h2>
+
+<section style="display:flex;justify-content:center;padding-bottom:50px;">
+
+<form style="background:white;width:650px;padding:30px;border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,.2);">
+
+<input type="text" placeholder="Car Name" required style="width:100%;padding:12px;margin:10px 0;">
+
+<input type="text" placeholder="Brand Name" required style="width:100%;padding:12px;margin:10px 0;">
+
+<input type="text" placeholder="Model" required style="width:100%;padding:12px;margin:10px 0;">
+
+<input type="number" placeholder="Manufacturing Year" required style="width:100%;padding:12px;margin:10px 0;">
+
+<input type="text" placeholder="Registration Number" required style="width:100%;padding:12px;margin:10px 0;">
+
+<input type="text" placeholder="Color" required style="width:100%;padding:12px;margin:10px 0;">
+
+<input type="text" placeholder="Fuel Type" required style="width:100%;padding:12px;margin:10px 0;">
+
+<input type="number" placeholder="Price" required style="width:100%;padding:12px;margin:10px 0;">
+
+<input type="text" placeholder="Owner Name" required style="width:100%;padding:12px;margin:10px 0;">
+
+<input type="text" placeholder="Contact Number" required style="width:100%;padding:12px;margin:10px 0;">
+
+<button style="width:100%;padding:15px;background:orange;color:white;border:none;border-radius:8px;font-size:18px;cursor:pointer;">
+Register Car
+</button>
+
+</form>
+
+</section>
+
+<footer style="background:#111;color:white;text-align:center;padding:25px;">
+
+<h3>Car Management System</h3>
+
+<p>Manage Your Cars Easily & Efficiently</p>
+
+<br>
+
+<p>© 2026 All Rights Reserved</p>
+
+<p>Developed By <b>Kazi Mohiuddin</b></p>
+
+</footer>
+
+</body>
+</html>
